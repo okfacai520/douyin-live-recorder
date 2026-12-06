@@ -1,0 +1,30 @@
+# ---- 打包 / 构建产物（体积大，走 Releases 分发）----
+/dist/
+/build/
+*.spec
+*.exe
+/ms-playwright/
+
+# ---- 运行时生成：配置与 Cookie，绝不要提交 ----
+/config/
+/logs/
+*.log
+cookies.json
+settings.json
+
+# ---- Python 缓存 / 虚拟环境 ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ---- 录制产物与中间文件 ----
+*.flv
+*.ts
+*.mp4
+*.mkv
+*.pending
+
+# ---- 打包压缩包 / 发布产物 ----
+*.zip
+*.7z
